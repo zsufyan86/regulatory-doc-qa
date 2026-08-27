@@ -1,0 +1,21 @@
+{
+  "answerable": [
+    {"q": "What is the minimum duration of long-term testing for a drug substance at submission?", "expect_section": "2.1.7", "expect_contains": ["12 months"]},
+    {"q": "How often should long-term testing be done for a drug substance with a re-test period of at least 12 months?", "expect_section": "2.1.6", "expect_contains": ["3 months", "6 months"]},
+    {"q": "What is the accelerated storage condition in the general case for a drug substance?", "expect_section": "2.1.7.1", "expect_contains": ["40", "75"]},
+    {"q": "How is significant change defined for a drug substance?", "expect_section": "2.1.7.1", "expect_contains": ["specification"]},
+    {"q": "On how many primary batches should formal stability data be provided for a drug substance?", "expect_section": "2.1.3", "expect_contains": ["three"]},
+    {"q": "What should photostability testing follow as a standard condition?", "expect_section": "2.1.2", "expect_contains": ["Q1B"]},
+    {"q": "What is the purpose of stress testing a drug substance?", "expect_section": "2.1.2", "expect_contains": ["degradation"]},
+    {"q": "What storage statement terms should be avoided on labeling?", "expect_section": "2.1.10", "expect_contains": ["ambient", "room temperature"]},
+    {"q": "How many time points are recommended at the accelerated storage condition for a drug product?", "expect_section": "2.2.6", "expect_contains": ["three"]},
+    {"q": "What defines significant change for a drug product regarding assay?", "expect_section": "2.2.7.1", "expect_contains": ["5%"]}
+  ],
+  "must_refuse": [
+    {"q": "What does this guideline say about GDPR compliance?"},
+    {"q": "What is the recommended cybersecurity policy for the manufacturing site?"},
+    {"q": "How much should a stability chamber cost to purchase?"},
+    {"q": "What is the CEO's email address for the drug sponsor?"},
+    {"q": "What programming language should be used to automate the submission?"}
+  ]
+}

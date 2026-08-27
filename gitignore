@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build artifacts (regenerate with chunker.py + ingest.py)
+db/
+chunks.json
+
+# Editors and OS
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Media
+*.mp4
+*.mov
